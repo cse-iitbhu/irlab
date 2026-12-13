@@ -7,6 +7,7 @@ import puja from "../assets/Puja_maam.jpeg"
 import jasvinder from "../assets/jasvinder_sir.jpeg"
 import krishna from "../assets/krishna.jpeg"
 import arjun from "../assets/arjun.jpg"
+import arjunram from "../assets/arjunram.jpeg"
 import sushil from "../assets/sushil.jpg"
 import { Alumni } from '../components/Alumni'
 import { AiOutlineMail } from 'react-icons/ai'
@@ -19,7 +20,7 @@ import { IoMdSchool } from 'react-icons/io'
 const faculty = [
   {
     name: "Dr. Sukomal Pal",
-    title: "Associate Professor",
+    title: "Professor",
     image: spalsir,
     email: "spal.cse@iitbhu.ac.in",
     url: "spal.html",
@@ -30,7 +31,15 @@ const faculty = [
 ]
 
 const current = [
-
+   
+   {
+    name: "Mr. Arjunram Pal",
+    image: arjunram,
+    desg:"Research Scholar",
+    url : "https://www.linkedin.com/in/arjunram-pal-2858211b4/",
+    display : true,
+    email : "palarjunrampalbansilal.rs.cse26@itbhu.ac.in "
+  },
    {
     name: "Ms. Puja Kumari",
     image: puja,

@@ -12,7 +12,44 @@ import copy from "copy-to-clipboard";
 import { Link } from 'react-router-dom';
 
 const data = [
-
+    {
+    authors: "Krishna Tewari, Shivam, Sukomal Pal",
+    year: "2026",
+    category: "Journal",
+    desc: "Systematic analysis of story illustration pipelines, examining how narrative processing and prompt repair components impact visual generation.",
+    name: "How Do Different Components Affect Story Illustration? From Narrative Processing to Prompt Repair",
+    link: "https://www.mdpi.com/2078-2489/17/10/1021",
+    bibtex: "@article{DBLP:journals/information/TewariSP26,\n" +
+      "  author = {Krishna Tewari and Shivam and Sukomal Pal},\n" +
+      "  title = {How Do Different Components Affect Story Illustration? From Narrative Processing to Prompt Repair},\n" +
+      "  journal = {Inf.},\n" +
+      "  volume = {17},\n" +
+      "  number = {10},\n" +
+      "  pages = {1021},\n" +
+      "  year = {2026},\n" +
+      "  url = {https://doi.org/10.3390/info17101021},\n" +
+      "  doi = {10.3390/info17101021}\n" +
+      "}"
+    },
+    {
+    authors: "Arjun Mukherjee, Thomas Mandl, Sukomal Pal",
+    year: "2026",
+    category: "Journal",
+    desc: "Annotation-Budget Fairness Reliability (ABFR) framework to show that hate-speech classifiers stabilize in performance at modest data budgets, whereas fairness reliability fails to stabilize even at 90% of the training data.",
+    name: "Annotation-Budget Fairness Reliability: How Much Data Does a Trustworthy Fairness Audit of Hate-Speech Classifiers Require?",
+    link: "https://www.mdpi.com/2078-2489/17/9/903",
+    bibtex: "@article{DBLP:journals/information/MukherjeeMP26,\n" +
+      "  author = {Arjun Mukherjee and Thomas Mandl and Sukomal Pal},\n" +
+      "  title = {Annotation-Budget Fairness Reliability: How Much Data Does a Trustworthy Fairness Audit of Hate-Speech Classifiers Require?},\n" +
+      "  journal = {Inf.},\n" +
+      "  volume = {17},\n" +
+      "  number = {9},\n" +
+      "  pages = {903},\n" +
+      "  year = {2026},\n" +
+      "  url = {https://doi.org/10.3390/info17090903},\n" +
+      "  doi = {10.3390/info17090903}\n" +
+      "}"
+   },
   {
     authors: "Krishna Tewari, Supriya Chanda, Nirmit Patil, Sukomal Pal",
     year: "2026",
